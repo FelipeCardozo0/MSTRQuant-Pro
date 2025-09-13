@@ -1,0 +1,175 @@
+{
+  "timestamp": "2025-09-13T18:24:01.814205",
+  "environment": "load_testing",
+  "tests": {
+    "baseline": {
+      "test_config": {
+        "concurrent_users": 10,
+        "requests_per_user": 10,
+        "total_requests": 100
+      },
+      "results": {
+        "total_time": 0.07471299171447754,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "success_rate": 100.0,
+        "requests_per_second": 1338.4553034920493,
+        "response_times": {
+          "mean": 0.006928305625915527,
+          "median": 0.007048606872558594,
+          "p95": 0.011295080184936522,
+          "p99": 0.011966397762298586,
+          "min": 0.001603841781616211,
+          "max": 0.012408018112182617
+        }
+      },
+      "errors": []
+    },
+    "stress": {
+      "10_users": {
+        "test_config": {
+          "concurrent_users": 10,
+          "requests_per_user": 10,
+          "total_requests": 100
+        },
+        "results": {
+          "total_time": 0.07141304016113281,
+          "successful_requests": 100,
+          "failed_requests": 0,
+          "success_rate": 100.0,
+          "requests_per_second": 1400.304479047034,
+          "response_times": {
+            "mean": 0.0065916705131530764,
+            "median": 0.006245017051696777,
+            "p95": 0.011834025382995605,
+            "p99": 0.0123895001411438,
+            "min": 0.0013859272003173828,
+            "max": 0.012420892715454102
+          }
+        },
+        "errors": []
+      },
+      "50_users": {
+        "test_config": {
+          "concurrent_users": 50,
+          "requests_per_user": 20,
+          "total_requests": 1000
+        },
+        "results": {
+          "total_time": 0.13982605934143066,
+          "successful_requests": 1000,
+          "failed_requests": 0,
+          "success_rate": 100.0,
+          "requests_per_second": 7151.742705972824,
+          "response_times": {
+            "mean": 0.006636034250259399,
+            "median": 0.006629586219787598,
+            "p95": 0.011235344409942626,
+            "p99": 0.011996345520019531,
+            "min": 0.0012669563293457031,
+            "max": 0.012380838394165039
+          }
+        },
+        "errors": []
+      },
+      "100_users": {
+        "test_config": {
+          "concurrent_users": 100,
+          "requests_per_user": 50,
+          "total_requests": 5000
+        },
+        "results": {
+          "total_time": 0.34610509872436523,
+          "successful_requests": 5000,
+          "failed_requests": 0,
+          "success_rate": 100.0,
+          "requests_per_second": 14446.478882941716,
+          "response_times": {
+            "mean": 0.006690070772171021,
+            "median": 0.006709098815917969,
+            "p95": 0.011548292636871339,
+            "p99": 0.015138256549835208,
+            "min": 0.0010449886322021484,
+            "max": 0.023065805435180664
+          }
+        },
+        "errors": []
+      },
+      "200_users": {
+        "test_config": {
+          "concurrent_users": 200,
+          "requests_per_user": 100,
+          "total_requests": 20000
+        },
+        "results": {
+          "total_time": 0.8929939270019531,
+          "successful_requests": 20000,
+          "failed_requests": 0,
+          "success_rate": 100.0,
+          "requests_per_second": 22396.568885015786,
+          "response_times": {
+            "mean": 0.008404220056533813,
+            "median": 0.00678706169128418,
+            "p95": 0.012565088272094724,
+            "p99": 0.0701674342155456,
+            "min": 0.001035928726196289,
+            "max": 0.08072185516357422
+          }
+        },
+        "errors": []
+      },
+      "500_users": {
+        "test_config": {
+          "concurrent_users": 500,
+          "requests_per_user": 200,
+          "total_requests": 100000
+        },
+        "results": {
+          "total_time": 2.4306702613830566,
+          "successful_requests": 100000,
+          "failed_requests": 0,
+          "success_rate": 100.0,
+          "requests_per_second": 41140.91556914832,
+          "response_times": {
+            "mean": 0.0113686794090271,
+            "median": 0.007831096649169922,
+            "p95": 0.01793708801269528,
+            "p99": 0.13888126373290988,
+            "min": 0.0010340213775634766,
+            "max": 0.18336009979248047
+          }
+        },
+        "errors": []
+      }
+    },
+    "endurance": {
+      "duration_minutes": 2,
+      "total_batches": 12,
+      "average_success_rate": 100.0,
+      "average_response_time": 0.006700408061345418,
+      "success_rate_stability": {
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "response_time_stability": {
+        "mean": 0.006700408061345418,
+        "std": 0.00032226710329800616,
+        "min": 0.006417500495910645,
+        "max": 0.007650355339050293
+      }
+    }
+  },
+  "assessment": {
+    "overall_grade": "A",
+    "recommendations": [],
+    "performance_metrics": {
+      "max_requests_per_second": 1338.4553034920493,
+      "max_concurrent_users": 500,
+      "average_success_rate": 100.0,
+      "average_response_time": 0.006928305625915527,
+      "performance_stability": 0.0
+    }
+  }
+}

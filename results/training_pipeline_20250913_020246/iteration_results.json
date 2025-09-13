@@ -1,0 +1,252 @@
+[
+  {
+    "iteration": 1,
+    "train_size": 13704,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 80,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 150,
+        "max_depth": 12
+      },
+      "xgb": {
+        "n_estimators": 150,
+        "learning_rate": 0.08
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 68.5214861100049,
+        "MAE": 5.397088143683028,
+        "RMSE": 8.277770600228354,
+        "R2": 0.6555840574564573,
+        "MAPE": 222.02607677256637
+      },
+      "random_forest": {
+        "MSE": 34.907991432538395,
+        "MAE": 3.3828726552426365,
+        "RMSE": 5.908298522632247,
+        "R2": 0.82453870378354,
+        "MAPE": 24.597563036247283
+      },
+      "xgboost": {
+        "MSE": 49.29085649003922,
+        "MAE": 3.813542453516564,
+        "RMSE": 7.0207447247453185,
+        "R2": 0.7522447664147117,
+        "MAPE": 86.59053758186779
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                    feature  random_forest_importance  xgboost_importance  avg_importance\n0               Vega_Approx                  0.332673            0.105083        0.218878\n1              Delta_Approx                  0.310263            0.076794        0.193528\n3        Stock_Kurtosis_20d                  0.027091            0.282563        0.154827\n2              Gamma_Approx                  0.210704            0.054828        0.132766\n12       Stock_Skewness_20d                  0.002349            0.200013        0.101181\n..                      ...                       ...                 ...             ...\n56         Stock_Return_10d                  0.000063            0.000265        0.000164\n62  Stock_Price_MA_10_Ratio                  0.000047            0.000273        0.000160\n30           Stock_OC_Ratio                  0.000110            0.000186        0.000148\n57   Stock_Price_MA_5_Ratio                  0.000061            0.000229        0.000145\n66           Risk_Free_Rate                  0.000000            0.000000        0.000000\n\n[67 rows x 4 columns]"
+  },
+  {
+    "iteration": 2,
+    "train_size": 27404,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 100,
+        "batch_size": 64
+      },
+      "rf": {
+        "n_estimators": 200,
+        "max_depth": 15
+      },
+      "xgb": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 9.066532569952832,
+        "MAE": 1.7202652583269196,
+        "RMSE": 3.011068343620389,
+        "R2": 0.9003006088849987,
+        "MAPE": 58.93568133749844
+      },
+      "random_forest": {
+        "MSE": 1.276152993996442,
+        "MAE": 0.7085075390211046,
+        "RMSE": 1.129669418014156,
+        "R2": 0.9859668869560247,
+        "MAPE": 6.35459630224441
+      },
+      "xgboost": {
+        "MSE": 1.408483837902981,
+        "MAE": 0.8284203018350254,
+        "RMSE": 1.1867956175782672,
+        "R2": 0.984511721548365,
+        "MAPE": 50.50354354080613
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                   feature  random_forest_importance  xgboost_importance  avg_importance\n0             Gamma_Approx                  0.443786            0.145726        0.294756\n1             Delta_Approx                  0.373641            0.160607        0.267124\n2              Vega_Approx                  0.094035            0.140652        0.117343\n8                Stock_OBV                  0.002696            0.135399        0.069047\n6          Strike_Distance                  0.011006            0.081384        0.046195\n..                     ...                       ...                 ...             ...\n50         Stock_Return_5d                  0.000071            0.000590        0.000331\n48        Stock_Return_10d                  0.000074            0.000578        0.000326\n53  Stock_Price_MA_5_Ratio                  0.000063            0.000544        0.000304\n64       Stock_BB_Position                  0.000033            0.000468        0.000250\n66          Risk_Free_Rate                  0.000000            0.000000        0.000000\n\n[67 rows x 4 columns]"
+  },
+  {
+    "iteration": 3,
+    "train_size": 41105,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 120,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 250,
+        "max_depth": 18
+      },
+      "xgb": {
+        "n_estimators": 250,
+        "learning_rate": 0.12
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 48.63586844069863,
+        "MAE": 4.3641801788667225,
+        "RMSE": 6.973942101903243,
+        "R2": 0.9274428447052808,
+        "MAPE": 86.65077263870134
+      },
+      "random_forest": {
+        "MSE": 72.20452840954997,
+        "MAE": 3.787520637539158,
+        "RMSE": 8.497324779573272,
+        "R2": 0.892282067766889,
+        "MAPE": 12.705869042988867
+      },
+      "xgboost": {
+        "MSE": 88.83638505910527,
+        "MAE": 4.237312807181027,
+        "RMSE": 9.425305568473908,
+        "R2": 0.867469923058654,
+        "MAPE": 38.51463483837107
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                     feature  random_forest_importance  xgboost_importance  avg_importance\n0               Gamma_Approx                  0.421301            0.202229        0.311765\n1               Delta_Approx                  0.388804            0.201466        0.295135\n2                Vega_Approx                  0.101181            0.145372        0.123277\n5                  Stock_OBV                  0.009630            0.108285        0.058958\n6            Strike_Distance                  0.008692            0.092179        0.050436\n..                       ...                       ...                 ...             ...\n60  Stock_Range_Position_50d                  0.000045            0.000602        0.000324\n29              Stock_Volume                  0.000117            0.000514        0.000316\n64         Stock_BB_Position                  0.000035            0.000575        0.000305\n61   Stock_Price_MA_10_Ratio                  0.000044            0.000465        0.000254\n66            Risk_Free_Rate                  0.000000            0.000000        0.000000\n\n[67 rows x 4 columns]"
+  },
+  {
+    "iteration": 4,
+    "train_size": 54806,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 100,
+        "batch_size": 48
+      },
+      "rf": {
+        "n_estimators": 200,
+        "max_depth": 15
+      },
+      "xgb": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 5643.819553832392,
+        "MAE": 41.90175969608353,
+        "RMSE": 75.12535892647962,
+        "R2": 0.5516629469864205,
+        "MAPE": 149.54247500453604
+      },
+      "random_forest": {
+        "MSE": 9583.32980462728,
+        "MAE": 48.01695651865123,
+        "RMSE": 97.89448301424999,
+        "R2": 0.23871381753404042,
+        "MAPE": 27.801602560591952
+      },
+      "xgboost": {
+        "MSE": 10907.51196567508,
+        "MAE": 54.36969109016231,
+        "RMSE": 104.4390346837574,
+        "R2": 0.13352265717275813,
+        "MAPE": 35.40048258333804
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                          feature  random_forest_importance  xgboost_importance  avg_importance\n0                    Gamma_Approx                  0.462029            0.220034        0.341031\n1                    Delta_Approx                  0.316627            0.122385        0.219506\n3                       Stock_OBV                  0.040079            0.350063        0.195071\n2                     Vega_Approx                  0.111541            0.047273        0.079407\n6                       Moneyness                  0.012085            0.071819        0.041952\n..                            ...                       ...                 ...             ...\n42                   Stock_Volume                  0.000083            0.000305        0.000194\n62       Stock_Range_Position_50d                  0.000034            0.000340        0.000187\n53  Stock_Resistance_Distance_20d                  0.000054            0.000320        0.000187\n58  Stock_Resistance_Distance_50d                  0.000039            0.000289        0.000164\n66                 Risk_Free_Rate                  0.000000            0.000000        0.000000\n\n[67 rows x 4 columns]"
+  },
+  {
+    "iteration": 5,
+    "train_size": 68507,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 90,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 180,
+        "max_depth": 14
+      },
+      "xgb": {
+        "n_estimators": 180,
+        "learning_rate": 0.09
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 21892.96897135051,
+        "MAE": 101.0700093671691,
+        "RMSE": 147.96272831814946,
+        "R2": 0.639398766444595,
+        "MAPE": 128.6399184813572
+      },
+      "random_forest": {
+        "MSE": 16174.36979270636,
+        "MAE": 59.59912862366114,
+        "RMSE": 127.17849579510822,
+        "R2": 0.7335903729245818,
+        "MAPE": 19.060616317010467
+      },
+      "xgboost": {
+        "MSE": 21194.510563656157,
+        "MAE": 71.39471301997304,
+        "RMSE": 145.5833457633673,
+        "R2": 0.6509031432027828,
+        "MAPE": 27.178114860059356
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                     feature  random_forest_importance  xgboost_importance  avg_importance\n1                  Stock_OBV                  0.319255            0.582458        0.450856\n0               Gamma_Approx                  0.358060            0.092419        0.225239\n2               Delta_Approx                  0.176725            0.034456        0.105590\n3                Vega_Approx                  0.062498            0.036098        0.049298\n4             Historical_Vol                  0.024853            0.058892        0.041872\n..                       ...                       ...                 ...             ...\n46              Stock_Volume                  0.000063            0.000162        0.000113\n54           Stock_Return_5d                  0.000044            0.000178        0.000111\n63  Stock_Mean_Reversion_10d                  0.000024            0.000193        0.000109\n62   Stock_Price_MA_10_Ratio                  0.000028            0.000156        0.000092\n66            Risk_Free_Rate                  0.000000            0.000000        0.000000\n\n[67 rows x 4 columns]"
+  }
+]

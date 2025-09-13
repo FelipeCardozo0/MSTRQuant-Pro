@@ -1,0 +1,252 @@
+[
+  {
+    "iteration": 1,
+    "train_size": 13704,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 80,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 150,
+        "max_depth": 12
+      },
+      "xgb": {
+        "n_estimators": 150,
+        "learning_rate": 0.08
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 12.631779521076204,
+        "MAE": 2.373419661387514,
+        "RMSE": 3.5541214837250856,
+        "R2": 0.9365077073376777,
+        "MAPE": 149.65234463045869
+      },
+      "random_forest": {
+        "MSE": 88.62181400985371,
+        "MAE": 5.991238138094119,
+        "RMSE": 9.413915976354033,
+        "R2": 0.5545519028422585,
+        "MAPE": 58.660795546986414
+      },
+      "xgboost": {
+        "MSE": 68.03117198687819,
+        "MAE": 5.118091093993084,
+        "RMSE": 8.248101114006678,
+        "R2": 0.6580485691074158,
+        "MAPE": 88.73280296900113
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                 feature  random_forest_importance  xgboost_importance  avg_importance\n0                 Is_ITM                  0.282970            0.370322        0.326646\n1         Historical_Vol                  0.191742            0.096958        0.144350\n10                Is_OTM                  0.002388            0.240401        0.121394\n2     Time_to_Expiration                  0.181319            0.047365        0.114342\n4        Strike_Distance                  0.116499            0.068806        0.092652\n3                 Strike                  0.144634            0.029651        0.087143\n5               Vol_Rank                  0.048297            0.022325        0.035311\n6          Is_Short_Term                  0.008987            0.050964        0.029976\n9                 Is_ATM                  0.003504            0.032665        0.018084\n7             Stock_MACD                  0.006913            0.014678        0.010796\n8              Moneyness                  0.004633            0.007452        0.006043\n11                  Type                  0.001888            0.006727        0.004307\n16  Stock_Vol_Regime_20d                  0.000508            0.004744        0.002626\n12       Stock_ATR_Ratio                  0.001568            0.001215        0.001391\n13          Stock_RSI_14                  0.001407            0.001209        0.001308\n14     Stock_BB_Position                  0.001388            0.001079        0.001234\n18      Quarter_Progress                  0.000174            0.001831        0.001003\n15    Stock_Volume_Ratio                  0.000793            0.000450        0.000622\n19          Is_Month_End                  0.000056            0.000802        0.000429\n17       Days_To_Weekend                  0.000330            0.000356        0.000343\n20        Risk_Free_Rate                  0.000000            0.000000        0.000000\n21          High_Vol_Env                  0.000000            0.000000        0.000000\n22           Low_Vol_Env                  0.000000            0.000000        0.000000\n23          Is_Long_Term                  0.000000            0.000000        0.000000"
+  },
+  {
+    "iteration": 2,
+    "train_size": 27404,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 100,
+        "batch_size": 64
+      },
+      "rf": {
+        "n_estimators": 200,
+        "max_depth": 15
+      },
+      "xgb": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 1.3002975712834102,
+        "MAE": 0.8328153072862139,
+        "RMSE": 1.140305911272677,
+        "R2": 0.9857013830673367,
+        "MAPE": 35.9909149258764
+      },
+      "random_forest": {
+        "MSE": 4.556778564813076,
+        "MAE": 1.2993796987042716,
+        "RMSE": 2.1346612295193528,
+        "R2": 0.9498917535615143,
+        "MAPE": 11.522638665943253
+      },
+      "xgboost": {
+        "MSE": 3.421028542613471,
+        "MAE": 1.18686362845179,
+        "RMSE": 1.8496022660597793,
+        "R2": 0.9623809366972387,
+        "MAPE": 15.33917822217949
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                 feature  random_forest_importance  xgboost_importance  avg_importance\n1                 Is_ITM                  0.265589            0.427909        0.346749\n0                 Strike                  0.336590            0.075808        0.206199\n3        Strike_Distance                  0.116502            0.080370        0.098436\n2     Time_to_Expiration                  0.136497            0.039437        0.087967\n4         Historical_Vol                  0.057353            0.043381        0.050367\n12                Is_OTM                  0.001834            0.072758        0.037296\n8          Is_Short_Term                  0.006890            0.060198        0.033544\n10  Stock_Vol_Regime_20d                  0.002588            0.063817        0.033202\n5               Vol_Rank                  0.033820            0.029187        0.031504\n7              Moneyness                  0.013477            0.029002        0.021239\n6             Stock_MACD                  0.015614            0.025439        0.020526\n11                Is_ATM                  0.002402            0.020323        0.011362\n9                   Type                  0.005476            0.009113        0.007295\n14          Stock_RSI_14                  0.001073            0.006075        0.003574\n17      Quarter_Progress                  0.000722            0.006259        0.003490\n13       Stock_ATR_Ratio                  0.001081            0.003729        0.002405\n20          High_Vol_Env                  0.000007            0.004618        0.002313\n16     Stock_BB_Position                  0.000922            0.000956        0.000939\n15    Stock_Volume_Ratio                  0.001028            0.000614        0.000821\n18       Days_To_Weekend                  0.000445            0.000397        0.000421\n19          Is_Month_End                  0.000092            0.000610        0.000351\n21        Risk_Free_Rate                  0.000000            0.000000        0.000000\n22           Low_Vol_Env                  0.000000            0.000000        0.000000\n23          Is_Long_Term                  0.000000            0.000000        0.000000"
+  },
+  {
+    "iteration": 3,
+    "train_size": 41105,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 120,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 250,
+        "max_depth": 18
+      },
+      "xgb": {
+        "n_estimators": 250,
+        "learning_rate": 0.12
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 148.10399654579717,
+        "MAE": 6.04755793787328,
+        "RMSE": 12.169798541709604,
+        "R2": 0.7790518598378791,
+        "MAPE": 155.76437838879804
+      },
+      "random_forest": {
+        "MSE": 138.41437215153633,
+        "MAE": 6.19632103504981,
+        "RMSE": 11.76496375479059,
+        "R2": 0.7935072731873725,
+        "MAPE": 20.836703604742425
+      },
+      "xgboost": {
+        "MSE": 156.78093140759609,
+        "MAE": 6.691140374450021,
+        "RMSE": 12.52121924604773,
+        "R2": 0.766107221848792,
+        "MAPE": 30.004209167452856
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                 feature  random_forest_importance  xgboost_importance  avg_importance\n1                 Is_ITM                  0.291567            0.416670        0.354119\n0                 Strike                  0.299951            0.060030        0.179990\n3        Strike_Distance                  0.129088            0.091928        0.110508\n2     Time_to_Expiration                  0.148499            0.036464        0.092481\n9          Is_Short_Term                  0.007948            0.102636        0.055292\n4         Historical_Vol                  0.047715            0.036737        0.042226\n5               Vol_Rank                  0.032753            0.048940        0.040846\n8             Stock_MACD                  0.009237            0.047591        0.028414\n11                Is_OTM                  0.001882            0.038110        0.019996\n6              Moneyness                  0.013651            0.024445        0.019048\n12  Stock_Vol_Regime_20d                  0.001329            0.036021        0.018675\n10                Is_ATM                  0.001885            0.033155        0.017520\n7                   Type                  0.009865            0.010818        0.010341\n15       Stock_ATR_Ratio                  0.000946            0.006383        0.003664\n14          Stock_RSI_14                  0.000965            0.005883        0.003424\n16     Stock_BB_Position                  0.000849            0.001142        0.000996\n18      Quarter_Progress                  0.000369            0.001563        0.000966\n13    Stock_Volume_Ratio                  0.000968            0.000633        0.000800\n17       Days_To_Weekend                  0.000435            0.000352        0.000393\n19          Is_Month_End                  0.000096            0.000499        0.000297\n20          High_Vol_Env                  0.000004            0.000000        0.000002\n21        Risk_Free_Rate                  0.000000            0.000000        0.000000\n22           Low_Vol_Env                  0.000000            0.000000        0.000000\n23          Is_Long_Term                  0.000000            0.000000        0.000000"
+  },
+  {
+    "iteration": 4,
+    "train_size": 54806,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 100,
+        "batch_size": 48
+      },
+      "rf": {
+        "n_estimators": 200,
+        "max_depth": 15
+      },
+      "xgb": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 9413.404850962574,
+        "MAE": 61.80336353700614,
+        "RMSE": 97.02270276055276,
+        "R2": 0.25221241582068676,
+        "MAPE": 390.6492278671687
+      },
+      "random_forest": {
+        "MSE": 12051.371639073677,
+        "MAE": 62.64072763276758,
+        "RMSE": 109.77873946750198,
+        "R2": 0.042656060510509075,
+        "MAPE": 39.64870843897501
+      },
+      "xgboost": {
+        "MSE": 12000.047041674381,
+        "MAE": 64.0131796960503,
+        "RMSE": 109.54472621570781,
+        "R2": 0.04673321402784347,
+        "MAPE": 46.78553755248309
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                 feature  random_forest_importance  xgboost_importance  avg_importance\n0                 Strike                  0.424768            0.084407        0.254588\n1                 Is_ITM                  0.257132            0.183952        0.220542\n11                Is_OTM                  0.001682            0.386814        0.194248\n3        Strike_Distance                  0.104924            0.079744        0.092334\n2     Time_to_Expiration                  0.124880            0.035884        0.080382\n4         Historical_Vol                  0.032149            0.017729        0.024939\n9             Stock_MACD                  0.005587            0.042976        0.024282\n5               Vol_Rank                  0.017079            0.031239        0.024159\n7          Is_Short_Term                  0.006646            0.037174        0.021910\n6              Moneyness                  0.010570            0.031844        0.021207\n8                   Type                  0.006432            0.017145        0.011789\n14                Is_ATM                  0.001319            0.019396        0.010358\n10      Quarter_Progress                  0.001702            0.009749        0.005726\n18  Stock_Vol_Regime_20d                  0.000145            0.010260        0.005203\n13          Stock_RSI_14                  0.001490            0.004764        0.003127\n12       Stock_ATR_Ratio                  0.001541            0.002190        0.001866\n15     Stock_BB_Position                  0.000863            0.002267        0.001565\n16    Stock_Volume_Ratio                  0.000696            0.001085        0.000891\n19          Is_Month_End                  0.000102            0.000586        0.000344\n17       Days_To_Weekend                  0.000290            0.000306        0.000298\n20          High_Vol_Env                  0.000002            0.000487        0.000244\n21        Risk_Free_Rate                  0.000000            0.000000        0.000000\n22           Low_Vol_Env                  0.000000            0.000000        0.000000\n23          Is_Long_Term                  0.000000            0.000000        0.000000"
+  },
+  {
+    "iteration": 5,
+    "train_size": 68507,
+    "test_size": 17126,
+    "parameters": {
+      "nn": {
+        "epochs": 90,
+        "batch_size": 32
+      },
+      "rf": {
+        "n_estimators": 180,
+        "max_depth": 14
+      },
+      "xgb": {
+        "n_estimators": 180,
+        "learning_rate": 0.09
+      }
+    },
+    "performance": {
+      "neural_network": {
+        "MSE": 22160.679232546867,
+        "MAE": 85.30323721300084,
+        "RMSE": 148.86463392138128,
+        "R2": 0.6349892845443021,
+        "MAPE": 98.18480856340815
+      },
+      "random_forest": {
+        "MSE": 31592.489687195728,
+        "MAE": 105.3180918072007,
+        "RMSE": 177.7427626858425,
+        "R2": 0.47963701190106645,
+        "MAPE": 30.48844585955086
+      },
+      "xgboost": {
+        "MSE": 30493.21670654019,
+        "MAE": 103.01372816408994,
+        "RMSE": 174.6230703731331,
+        "R2": 0.49774324469924225,
+        "MAPE": 35.7882326171521
+      },
+      "ensemble": {
+        "RMSE": NaN,
+        "R2": 1.0,
+        "MSE": NaN,
+        "MAE": NaN,
+        "MAPE": NaN
+      }
+    },
+    "feature_importance": "                 feature  random_forest_importance  xgboost_importance  avg_importance\n0                 Strike              5.480300e-01            0.179877        0.363954\n1                 Is_ITM              1.423366e-01            0.252956        0.197646\n2         Historical_Vol              1.091495e-01            0.057566        0.083358\n3     Time_to_Expiration              1.076260e-01            0.036850        0.072238\n5          Is_Short_Term              8.443231e-03            0.079291        0.043867\n6             Stock_MACD              8.072709e-03            0.078002        0.043038\n4        Strike_Distance              5.441958e-02            0.030929        0.042674\n18  Stock_Vol_Regime_20d              1.396605e-04            0.052305        0.026223\n7               Vol_Rank              6.618829e-03            0.042818        0.024718\n14                Is_OTM              7.511575e-04            0.047911        0.024331\n9                 Is_ATM              3.037002e-03            0.040069        0.021553\n8              Moneyness              4.915644e-03            0.023670        0.014293\n16      Quarter_Progress              3.877926e-04            0.019481        0.009934\n13       Stock_ATR_Ratio              9.237408e-04            0.018125        0.009525\n19          Is_Month_End              1.121337e-04            0.018895        0.009504\n11          Stock_RSI_14              1.397430e-03            0.011356        0.006377\n12     Stock_BB_Position              1.116542e-03            0.003523        0.002320\n10                  Type              1.667982e-03            0.002399        0.002033\n17       Days_To_Weekend              2.371561e-04            0.002393        0.001315\n15    Stock_Volume_Ratio              6.173511e-04            0.001540        0.001079\n20          High_Vol_Env              4.684742e-08            0.000041        0.000021\n21           Low_Vol_Env              0.000000e+00            0.000000        0.000000\n22        Risk_Free_Rate              0.000000e+00            0.000000        0.000000\n23          Is_Long_Term              0.000000e+00            0.000000        0.000000"
+  }
+]
