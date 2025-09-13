@@ -133,9 +133,17 @@ dmypy.json
 *.pkl.meta
 plots/
 results/
-production_models/
+production_models/*.pkl
+production_models/*.pkl.meta
 load_test_report_*.json
 *.log
+
+# Keep important production files but exclude large models
+!production_models/production_pipeline.py
+!production_models/deployment_report.json
+!production_models/feature_importance_production.csv
+!production_models/secure_feature_importance_20250913_180911.csv
+!production_models/security_report_20250913_180911.json
 
 # Keep important data files
 !mstr_data_*.csv
